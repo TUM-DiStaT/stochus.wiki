@@ -1,1 +1,1 @@
-Welcome to the Stochus wiki!
+Stochus is a tool for conducting stochastics-related studies in schools. It was developed by the Heinz Nixdorf-Chair of Mathematics Education at the Technical University of Munich. This Wiki is mainly for technical purposes.
